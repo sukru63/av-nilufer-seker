@@ -1,0 +1,14 @@
+Bu klasör hizmet kartları için fotoğraflar içerir.
+
+Gerekli fotoğraflar:
+- real-estate-law.jpg
+- family-law.jpg  
+- inheritance-law.jpg
+- criminal-law.jpg
+- tax-law.jpg
+- administrative-law.jpg
+- labor-law.jpg
+- constitutional-law.jpg
+
+Fotoğrafları PHOTO_SOURCES.md dosyasındaki kaynaklardan indirebilirsiniz.
+

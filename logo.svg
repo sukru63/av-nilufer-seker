@@ -1,0 +1,40 @@
+<svg width="400" height="120" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- White Background -->
+  <rect x="0" y="0" width="400" height="120" fill="white"/>
+  
+  <!-- Justice Scale with NS Monogram -->
+  <g transform="translate(30, 30)">
+    <!-- Scale Beam -->
+    <line x1="0" y1="20" x2="80" y2="20" stroke="#8B4513" stroke-width="4" stroke-linecap="round"/>
+    
+    <!-- Central Pivot -->
+    <line x1="40" y1="20" x2="40" y2="50" stroke="#8B4513" stroke-width="3"/>
+    
+    <!-- Left Pan with N -->
+    <ellipse cx="15" cy="45" rx="12" ry="3" fill="none" stroke="#8B4513" stroke-width="3"/>
+    <line x1="15" y1="42" x2="15" y2="20" stroke="#8B4513" stroke-width="3"/>
+    
+    <!-- N Letter integrated into left pan -->
+    <text x="15" y="35" font-family="Arial, sans-serif" font-size="16" font-weight="bold" 
+          fill="#8B4513" text-anchor="middle">N</text>
+    
+    <!-- Right Pan with S -->
+    <ellipse cx="65" cy="45" rx="12" ry="3" fill="none" stroke="#8B4513" stroke-width="3"/>
+    <line x1="65" y1="42" x2="65" y2="20" stroke="#8B4513" stroke-width="3"/>
+    
+    <!-- S Letter integrated into right pan -->
+    <text x="65" y="35" font-family="Arial, sans-serif" font-size="16" font-weight="bold" 
+          fill="#8B4513" text-anchor="middle">S</text>
+    
+    <!-- Scale Details -->
+    <circle cx="40" cy="20" r="4" fill="#8B4513"/>
+  </g>
+  
+  <!-- Text: AV. NİLÜFER ŞEKER -->
+  <text x="130" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="700" 
+        fill="#8B4513">AV. NİLÜFER ŞEKER</text>
+  
+  <!-- Text: HUKUK & DANIŞMANLIK -->
+  <text x="130" y="65" font-family="Arial, sans-serif" font-size="16" font-weight="700" 
+        fill="#8B4513">HUKUK & DANIŞMANLIK</text>
+</svg>
